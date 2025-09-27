@@ -1,0 +1,1 @@
+http://192.168.1.175/rpc/PLUGS_UI.SetConfig?config={"leds":{"mode":"switch","colors":{"switch:0":{"on":{"rgb":[0,100,0],"brightness":100},"off":{"rgb":[100,100,100],"brightness":50}}}}}
